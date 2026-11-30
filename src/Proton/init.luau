@@ -1,6 +1,6 @@
 -- Proton UI library
--- https://ave.is-a.dev/Proton
--- Copyright (c) 2024 ayvacs.
+-- https://ayvacs.com/Proton
+-- Copyright (c) 2026 ayvacs.
 
 -- Permission is hereby granted, free of charge, to any person obtaining a copy
 -- of this software and associated documentation files (the "Software"), to deal

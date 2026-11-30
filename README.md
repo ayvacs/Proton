@@ -20,4 +20,4 @@ local MyGui = new "ScreenGui" {
 
 ## Documentation
 
-Please [view the full documentation](https://ave.is-a.dev/Proton).
+Please [view the full documentation](https://ayvacs.com/Proton).
